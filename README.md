@@ -77,3 +77,11 @@ The notebook also serializes the processed dataframe and similarity matrix using
 - Add a Streamlit front-end for interactive movie search
 - Incorporate movie posters via the TMDB API
 - Experiment with weighting cast/director more heavily than overview text
+  
+👩‍💻 Author
+Harshita Dixit
+
+GitHub: HarshitaDixit2001
+
+⭐ Support
+If you find this project useful, consider giving the repository a ⭐ on GitHub.
